@@ -1,0 +1,9 @@
+{
+  "name": "Lunax Command Center",
+  "short_name": "Lunax",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090d18",
+  "theme_color": "#090d18",
+  "description": "Lunax Technologies Command Center"
+}
